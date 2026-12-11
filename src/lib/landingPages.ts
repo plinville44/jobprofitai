@@ -56,13 +56,17 @@ export const LANDING_PAGES: Record<LandingSlug, LandingPageConfig> = {
   },
   "job-profit": {
     slug: "job-profit",
-    metaTitle: "QuickBooks job profit, plus what to change",
+    // Rewritten 2026-12-11 for message match: almost every paid click in this
+    // ad group searched "job costing in QuickBooks" (how-to searches), and the
+    // old headline ("QuickBooks job profit, plus what to change and what it's
+    // worth") didn't say whether the page was for them.
+    metaTitle: "Job costing for QuickBooks Online",
     metaDescription:
-      "Profit on every job from QuickBooks, with labor at your QuickBooks cost rates, then a ranked list of what to change and what it's worth. 14 days free, no credit card.",
-    eyebrow: "Job profit for QuickBooks",
-    headline: "QuickBooks job profit, plus what to change and what it's worth",
+      "Putting costs on jobs in QuickBooks Online? See the profit on every job, the costs not on a job yet, and what to change on your pricing. 14 days free, no credit card.",
+    eyebrow: "Job costing for QuickBooks Online",
+    headline: "Job costing in QuickBooks Online, with the profit on every job and what to change",
     subhead:
-      "Profit on every job with labor at your QuickBooks cost rates, then a ranked list of what to change on your pricing and the money you're owed.",
+      "If your costs go on Projects, customers or Classes, JobProfitAI shows the profit on every job with labor at your QuickBooks cost rates, lists the costs that aren't on a job yet, and ranks what to change on your pricing in dollars.",
     heroPreview: "feed",
     sections: ["estimate", "breakdown", "tracked"],
   },
